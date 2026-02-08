@@ -1,0 +1,186 @@
+/* ===== About Section ===== */
+.Aboutus {
+  margin: 60px 0 60px 60px;
+  height: 690px;
+  animation: sectionFade 1s ease forwards;
+}
+
+/* Image */
+.aboutcont img {
+  width: 425px;
+  height: 515px;
+  border-radius: 25px;
+  margin: 70px 30px 30px 60px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.aboutcont img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 20px 40px rgba(14, 165, 213, 0.35);
+}
+
+.aboutcont {
+  display: flex;
+  flex-direction: row;
+}
+
+/* Heading */
+.aboutxt h1 {
+  font-size: 60px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: rgb(14, 165, 213);
+  position: relative;
+  top: 70px;
+  left: 15px;
+  display: inline-block;
+  animation: slideRight 1s ease forwards;
+}
+
+/* Paragraph */
+#aboutxtp {
+  font-size: 27px;
+  margin: 10px;
+  position: relative;
+  top: 30px;
+  animation: fadeUp 1s ease forwards;
+}
+
+/* Button */
+.aboutcont button {
+  width: 140px;
+  height: 45px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 20px;
+  color: white;
+  background-color: rgb(14, 165, 213);
+  border: 2px solid rgb(14, 165, 213);
+  position: relative;
+  top: 40px;
+  left: 10px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.aboutcont button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(14, 165, 213, 0.5);
+  background-color: #0284C7;
+}
+
+/* ===== Tabs Section ===== */
+.about {
+  padding: 60px 0px 0px 0px;
+  margin-top: 10px;
+}
+
+/* Tabs container */
+.about-tabs {
+  display: flex;
+  gap: 150px;
+  justify-content: center;
+  margin-bottom: 30px;
+  animation: fadeUp 1s ease forwards;
+}
+
+/* Individual tab */
+.tab {
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  color: #0F172A;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.tab:hover {
+  color: #0EA5E9;
+  transform: translateY(-3px);
+}
+
+/* Active tab */
+.tab.active {
+  color: #0EA5E9;
+}
+
+/* Underline animation */
+.tab::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 0;
+  height: 3px;
+  background-color: #0EA5E9;
+  transform: translateX(-50%);
+  transition: width 0.4s ease;
+}
+
+.tab.active::after {
+  width: 100%;
+}
+
+/* ===== Content Area ===== */
+.about-content {
+  padding-left: 90px;
+  text-align: left;
+  animation: contentReveal 0.6s ease forwards;
+}
+
+.about-content h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #0369A1;
+}
+
+.about-content p {
+  font-size: 20px;
+  color: #334155;
+  position: relative;
+  top: 5px;
+  left: 10px;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes sectionFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes contentReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

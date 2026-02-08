@@ -1,0 +1,154 @@
+/* Profile image */
+.profile-img {
+  width: 550px;
+  height: 550px;
+  position: relative;
+  top: 50px;
+  animation: imgFloatIn 1.2s ease forwards;
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+
+
+/* Layout */
+.armnt {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* Text container */
+.armnttxt {
+  position: relative;
+  left: 180px;
+  top: 40px;
+  animation: textSlideIn 1s ease forwards;
+}
+
+/* Headings */
+.armnttxt h2 {
+  font-size: 35px;
+  margin: 3px;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.armnttxt h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: rgb(14, 165, 213);
+  margin: 3px;
+  animation: glowText 2s ease-in-out infinite alternate;
+}
+
+.armnttxt p {
+  font-size: 1.6rem;
+  margin: 0;
+  animation: fadeUp 1s ease forwards;
+}
+
+/* Buttons */
+.btnshome {
+  width: 140px;
+  height: 45px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 20px;
+  margin: 30px 40px 20px 0px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  animation: fadeUp 1.2s ease forwards;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* Hover lift */
+.btnshome:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(14, 165, 213, 0.4);
+}
+
+/* Primary button */
+#btn1 {
+  color: white;
+  background-color: rgb(14, 165, 213);
+  border: 2px solid rgb(14, 165, 213);
+}
+
+/* Ripple glow */
+#btn1::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(255,255,255,0.4), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+#btn1:hover::after {
+  opacity: 1;
+}
+
+/* Secondary button */
+#btn2 {
+  background-color: transparent;
+  color: rgb(14, 165, 213);
+  border: 2px solid rgb(14, 165, 213);
+}
+
+#btn2:hover {
+  background-color: rgb(14, 165, 213);
+  color: white;
+}
+
+/* Click feedback */
+.btnshome:active {
+  transform: scale(0.95);
+}
+
+/* ===== Animations ===== */
+@keyframes imgFloatIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes textSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glowText {
+  from {
+    text-shadow: 0 0 5px rgba(14,165,213,0.4);
+  }
+  to {
+    text-shadow: 0 0 15px rgba(14,165,213,0.7);
+  }
+}
